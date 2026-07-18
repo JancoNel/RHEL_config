@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=OpenUtau
+Comment=Open source singing synthesizer
+Exec=/home/Ruan/Applications/OpenUtau/OpenUtau
+Path=/home/Ruan/Applications/OpenUtau
+Terminal=false
+Type=Application
+Categories=AudioVideo;Audio;Music;
+StartupNotify=true
+StartupWMClass=OpenUtau

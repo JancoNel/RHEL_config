@@ -1,0 +1,7 @@
+[MIME Cache]
+application/mathml+xml=libreoffice-math.desktop;
+application/vnd.kde.okular-archive=org.kde.okular.desktop;
+application/vnd.oasis.opendocument.formula=libreoffice-math.desktop;
+application/vnd.oasis.opendocument.formula-template=libreoffice-math.desktop;
+application/vnd.sun.xml.math=libreoffice-math.desktop;
+text/mathml=libreoffice-math.desktop;
